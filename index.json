@@ -1,0 +1,20 @@
+[
+    {
+        "name": "百合会",
+        "fileName": "baihehui.js",
+        "key": "baihehui",
+        "version": "1.0.1"
+    },
+    {
+        "name": "拷贝漫画",
+        "fileName": "copy_manga.js",
+        "key": "copy_manga",
+        "version": "1.7.3"
+    },
+    {
+        "name": "Komiic",
+        "fileName": "komiic_dual.js",
+        "key": "Komiic",
+        "version": "1.0.9"
+    }
+]
